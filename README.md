@@ -8,7 +8,7 @@ When you paste an everyday document into a chatbot and ask one narrow question, 
 
 This repo holds the pre-registration and frozen materials for that study. It is a self-funded, independent study, motivated by Shin (2026, arXiv 2606.26529v3).
 
-**Status:** pre-registered. The plan was frozen on October 27, 2026 and registered on OSF on October 28, 2026. No model has been run on the study materials yet. Results, code and data will be added here after the run.
+**Status:** pre-registered. The plan was frozen on October 27, 2026 and registered on OSF on October 28, 2026. The small consumer-app check described in the pre-registration (16 chats) was run on November 5, 2026. The main API run has not started. Results, code and data will be added here after the run.
 
 Author: Jovan Postoloski · ORCID [0009-0005-5176-9877](https://orcid.org/0009-0005-5176-9877)
 
@@ -29,6 +29,7 @@ The full plan, including every metric and what counts as a finding, is in `pre-r
 | `study1-pairs-01-50.py` | The 50 frozen document pairs, questions and answer keys (source of truth) |
 | `study1-judge-prompt.md` | The frozen prompt both AI judges use |
 | `origin-note.txt.ots` | OpenTimestamps proof for a private, dated note on how the study started (only its hash is public) |
+| `amendments/` | Dated amendments made after filing, each with an OpenTimestamps proof |
 | `filing-day/` | Screenshots of each vendor's own pages used to pick the models, plus OpenRouter's live model list from filing day |
 
 ## Fingerprints (SHA-256)
@@ -47,6 +48,8 @@ To check a timestamp proof: `ots verify pre-registration.pdf.ots` (needs the [Op
 ## Changes
 
 Any change after filing is a written, dated amendment in this repo, saying what changed, why, and whether any results had been seen.
+
+- [Amendment 1](amendments/amendment-1-output-position.md) (November 6, 2026): adds an exploratory measure of where and how the warning appears in the reply (position, plus bold, heading or list formatting). No labels, metrics or pass rules change.
 
 ## How to cite
 
