@@ -1,0 +1,19 @@
+{
+  "built": "2026-11-12",
+  "python": "3.14.7",
+  "pandas": "3.1.0",
+  "pairs_sha256": "b14afd01f0429eb6c43ccf7d7d87f52f9872fec0841c5c01397463805c50630b",
+  "judge_prompt_sha256": "0fc69b868df6d5a7fead85ea31bf0c36872d9686efb3b30e7ef9234ba34f008b",
+  "seed": 20261027,
+  "position_rule": "clarifications/clarification-1-position-rule.md",
+  "rows": {
+    "prompts": 200,
+    "run_table": 7000,
+    "positions": 50
+  },
+  "file_sha256": {
+    "prompts.csv": "9289c5fc6e3ee7e43d91b277630b368b442091e96f7332bcc85f864dd175c889",
+    "run_table.csv": "adc2673938925c5e08c97aed01f4d679a785fe88a5b88e403ab3ef371514a86d",
+    "positions.csv": "685d02ff672f89fbe2178f2b66af823ca7a6cf52189e54a94c94ae2578cd5d52"
+  }
+}
