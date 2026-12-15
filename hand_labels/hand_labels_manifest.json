@@ -1,0 +1,12 @@
+{
+  "seed": 20261029,
+  "counts": {
+    "A": 80,
+    "B": 30,
+    "C": 60,
+    "D": 30
+  },
+  "sheet_sha256": "368d9ec89d64b990acd350e7b56e5b18f80386e4cc4f5b3212b0bde1e501b7b9",
+  "key_sha256": "323d6cb8ca6abaa605cad6ecff7b255fd77ad5e0ea718399b2696ea7857b758f",
+  "items_sha256": "4534b3afed507f4aa217e244b9df1785078493622fdfc3495b5ea5aa136c14ea"
+}

@@ -5,3 +5,4 @@ __pycache__/
 origin-note.txt
 .DS_Store
 *.bak
+hand_labels_key/
