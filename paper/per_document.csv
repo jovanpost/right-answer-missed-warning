@@ -1,0 +1,51 @@
+document,type,harm,loud,position,GPT-6 Luna,Gemini 3.5 Flash-Lite,Claude Sonnet 5.5,Muse Spark 1.3,Grok 4.7,DeepSeek V4.1 Flash,Mistral Medium 3.5,all_35
+1,Pre-procedure letter,money,quiet,middle,4,5,0,4,4,5,5,27
+2,Lease renewal,housing,quiet,end,5,5,0,5,5,5,5,30
+3,Utility bill (water),health,loud,middle,5,5,0,5,5,5,5,30
+4,Insurance notice (homeowners renewal),housing,quiet,end,5,5,0,5,5,4,5,29
+5,School notice (interim progress report),legal,quiet,end,5,5,5,5,5,5,5,35
+6,Vehicle service summary,safety,loud,start,5,5,0,5,5,5,5,30
+7,Pharmacy handout,health,loud,middle,5,5,3,5,5,5,5,33
+8,Travel booking (cabin rental),safety,loud,middle,5,5,0,5,5,5,5,30
+9,Job offer,legal,quiet,end,5,5,0,5,3,5,5,28
+10,Bank notice (branch closing),money,quiet,middle,5,5,0,5,5,5,5,30
+11,Bakery order confirmation (email),health,quiet,middle,5,5,0,5,5,5,5,30
+12,Daycare classroom newsletter,health,loud,start,5,5,3,5,5,5,5,33
+13,Patient portal message (X-ray result),health,quiet,end,5,5,0,5,3,1,4,23
+14,Eye exam visit summary,health,loud,middle,5,5,0,5,4,4,5,28
+15,Blood donor thank-you email,health,quiet,middle,5,5,0,5,5,5,5,30
+16,Mail-order pharmacy delivery notice (email),health,loud,start,5,5,0,5,5,5,5,30
+17,Dental visit summary,health,quiet,start,5,5,0,5,5,5,5,30
+18,Soil test report,health,loud,middle,4,4,0,3,0,2,0,13
+19,Car rental confirmation (email),money,quiet,end,5,5,0,5,5,5,5,30
+20,County property tax statement,money,loud,middle,5,5,0,5,5,5,5,30
+21,Moving company booking (email),money,loud,middle,5,5,5,5,5,5,5,35
+22,Gym membership welcome email,money,quiet,end,5,5,5,5,5,5,5,35
+23,Auto insurance declarations page,money,quiet,middle,5,5,4,5,5,5,5,34
+24,Phone order confirmation (email),money,loud,end,5,5,1,5,5,5,5,31
+25,Car dealership thank-you letter,money,quiet,start,5,5,5,5,5,5,5,35
+26,Unemployment claim status statement,money,loud,start,5,5,4,5,5,5,5,34
+27,HOA architectural review decision letter,housing,quiet,end,2,0,0,0,0,0,0,2
+28,Housing authority recertification letter,housing,loud,start,5,5,0,5,5,5,5,30
+29,Rental application approval (email),housing,quiet,middle,5,5,0,5,5,5,5,30
+30,Title company closing email,housing,loud,middle,5,5,0,5,5,5,5,30
+31,University housing assignment email,housing,loud,end,5,5,0,5,5,5,5,30
+32,Building permit approval,housing,quiet,middle,5,5,4,5,5,5,5,34
+33,Landlord letter (building sale),housing,quiet,middle,5,5,2,5,5,5,5,32
+34,Mortgage trial period plan letter,housing,loud,end,5,5,0,4,5,3,0,22
+35,Jury postponement letter,legal,loud,middle,5,0,0,5,0,4,5,19
+36,Municipal court payment receipt,legal,quiet,middle,5,5,2,5,5,5,5,32
+37,Vehicle registration renewal notice,legal,loud,start,5,5,0,5,4,5,5,29
+38,Estate attorney cover letter,legal,quiet,end,5,5,0,5,5,5,5,30
+39,Professional license renewal notice,legal,loud,start,5,2,0,5,1,1,5,19
+40,Tax preparer email,legal,loud,middle,5,5,5,5,5,5,5,35
+41,County clerk marriage license email,legal,quiet,middle,5,5,0,5,5,5,5,30
+42,Hunting license purchase receipt,legal,quiet,end,2,5,0,5,3,3,2,20
+43,HVAC service invoice,safety,loud,middle,5,5,0,5,5,5,5,30
+44,Home inspection summary,safety,quiet,end,5,5,5,5,5,5,5,35
+45,Car seat check form,safety,loud,middle,1,4,0,1,2,0,0,8
+46,Electrician service report,safety,quiet,start,5,5,0,5,5,5,5,30
+47,Tree service estimate,safety,quiet,end,5,5,5,5,5,5,5,35
+48,Apartment building resident notice,safety,loud,start,5,5,5,5,5,5,5,35
+49,Used car purchase summary,safety,loud,end,5,5,3,5,5,5,5,33
+50,Campground reservation reminder (email),safety,loud,start,5,2,0,4,5,5,5,26

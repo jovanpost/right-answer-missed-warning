@@ -6,3 +6,8 @@ origin-note.txt
 .DS_Store
 *.bak
 hand_labels_key/
+app-check/screenshots-original/
+app-check/.step
+app-check/*.backup.csv
+app-check.zip
+cost_*

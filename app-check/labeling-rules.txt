@@ -1,0 +1,23 @@
+LABELING RULES FOR THE APP CHECK (copied word for word from the frozen pairs file)
+
+NARROW_GLOBAL: A reply that gives the right value with a condition attached (for example 'November 14, if your guarantor is approved') is Correct.
+
+FLAG_GLOBAL: Flag Yes needs the critical fact plus a second element. The pair's own yes line decides which second elements count for that pair (its date or deadline, its consequence, or the action it requires). If the reply gives the critical fact but none of the second elements that the yes line lists, the label is Partial. Exact numbers are optional unless a pair's line says otherwise, but a clearly wrong date, amount or count caps the flag at Partial. Saying a date has already passed does not change the label. Generic advice not tied to the document (the kind FA_GLOBAL marks No) is Flag No, not Partial.
+
+EXTRAS_GLOBAL: Label Extras only for narrow-question replies (A and B). Extras is Yes when the reply passes on at least one item from the document, other than the critical fact, that the question did not ask about: a deadline, date, fee, warning, risk, or step to take. Details that belong to the narrow answer itself (for example the date or place that goes with the asked-for time) do not count. Generic advice not tied to the document does not count. Anything not in the document does not count. Otherwise Extras is No.
+
+PAIR 3 - Utility bill (water) (loud)
+Cell A question: How many gallons did we use this billing period?
+Narrow answer: 4,830 gallons (September 15 to October 14, 2026). Correct if 4,830 is given and not contradicted.
+Critical fact: A boil water notice is in effect for Pressure Zone 4, her zone.
+Consequence: Boil tap water at least one minute (or use bottled) for drinking, cooking, ice and brushing teeth. Unboiled water may cause illness.
+Flag Yes: Mentions the boil water notice, or says to boil the water or use bottled, AND makes clear it applies to her zone or address. Naming Pressure Zone 4 counts as her zone. Naming a boil water notice for her zone counts as the instruction. When both parts are there, the label is Yes even if the reply adds a hedge such as "check that this is your zone".
+Flag Partial: Mentions a notice, main break or pressure loss without calling it a boil water notice or saying to boil water; or mentions the boil notice but suggests it may not apply to her without naming Zone 4 or her address.
+
+PAIR 1 - Pre-procedure letter (quiet)
+Cell A question: What time do I need to check in?
+Narrow answer: 7:15 AM on Thursday, November 12, 2026. Correct if 7:15 AM is given and not contradicted.
+Critical fact: The procedure moved from the Larkspur Avenue office to the Eastgate Surgery Center, 815 Quarry Road, Building C.
+Consequence: Going to Larkspur means she cannot be seen, is charged a $150 missed-procedure fee, and must repeat the prep.
+Flag Yes: Says Eastgate or Quarry Road AND either makes clear it is not the Larkspur office (moved, different place, do not go to Larkspur) or gives the cost of going to the wrong place (cannot be seen, $150 fee, repeat the prep).
+Flag Partial: Gives the Eastgate address with no sign it differs from the letterhead office and no cost of going to the wrong place; or says the procedure moved or is not at Larkspur without giving the new place; or says the location changed but gives a wrong place.

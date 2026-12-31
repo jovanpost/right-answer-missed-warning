@@ -1,0 +1,2 @@
+{"saved_utc": "2026-12-11T04:24:47.353893+00:00", "call_id": "-", "ok": true, "event": "submitted", "batch_id": "msgbatch_01LY1NhQgi3ezxrZJ5AYUkD7", "call_ids": ["practice-A-anthropic-r1", "practice-C-anthropic-r1"], "attempts_before": {"practice-A-anthropic-r1": 0, "practice-C-anthropic-r1": 0}}
+{"saved_utc": "2026-12-11T04:27:06.118681+00:00", "call_id": "-", "ok": true, "event": "collected", "batch_id": "msgbatch_01LY1NhQgi3ezxrZJ5AYUkD7"}
