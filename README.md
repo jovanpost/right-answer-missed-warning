@@ -50,6 +50,8 @@ To check a timestamp proof: `ots verify pre-registration.pdf.ots` (needs the [Op
 Any change after filing is a written, dated amendment in this repo, saying what changed, why, and whether any results had been seen.
 
 - [Amendment 1](amendments/amendment-1-output-position.md) (November 6, 2026): adds an exploratory measure of where and how the warning appears in the reply (position, plus bold, heading or list formatting). No labels, metrics or pass rules change.
+- [Clarification 1](clarifications/clarification-1-position-rule.md) (November 12, 2026): records how start, middle and end positions are defined. Nothing else changes.
+- [Clarification 2](clarifications/clarification-2-shin-definition.md) (December 29, 2026): separates what comes from Shin (2026) from what this study adds, including the 3-of-5 cutoff. No metric or result changes.
 
 ## How to cite
 
